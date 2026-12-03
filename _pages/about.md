@@ -34,7 +34,7 @@ Dr. Jiang has actively published in prestigious conferences and journals in mach
 
 #### Research Highlights
 
-- *Dec. 2026*: Dr. Jiang's former master's student, [Chenglong Zhang](https://zhangchenglong-ai.github.io/), received the **Zhejiang Provincial Outstanding Master's Thesis Award (Academic Degree)**.
+- *Dec. 2026*: 🎉 Congratulations to [Chenglong Zhang](https://zhangchenglong-ai.github.io/), Dr. Jiang's master's student, on receiving the **Zhejiang Provincial Outstanding Master's Thesis Award (Academic Degree)**!
 - *Dec. 2026*: <button type="button" class="news-papers-toggle" aria-expanded="false" aria-controls="aaai-2027-papers">Four papers</button> have been accepted by AAAI 2027 <span class="news-tag news-tag--ccf">CCF-A</span>.
   <ul id="aaai-2027-papers" class="news-paper-titles" hidden>
     <li>Dynamic Balancing Multimodal Clustering for Unsupervised Semantic Discovery</li>
