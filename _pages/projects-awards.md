@@ -34,6 +34,7 @@ author_profile: true
 <span class='anchor' id='student-mentoring-honors'></span>
 ## Student Mentoring Honors
 
+- Chenglong Zhang received the Zhejiang Provincial Outstanding Master's Thesis Award (Academic Degree) in Dec. 2026.
 - Chenglong Zhang and Yufeng Feng received the 2025 Hangzhou Normal University Outstanding Master's Thesis Award.
 - Xinjie Zhu received the 2024 Hangzhou Normal University Outstanding Undergraduate Thesis Award.
 - Junhao Xiang received the 2023 Hangzhou Normal University Outstanding Master's Thesis Award.

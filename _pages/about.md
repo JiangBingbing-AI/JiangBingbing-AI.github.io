@@ -19,26 +19,41 @@ redirect_from:
 
 Dr. Bingbing Jiang is an Associate Professor in the School of Information Science and Technology, Hangzhou Normal University (HZNU), Hangzhou, China. He received the BSc degree from the School of Computer Science and Technology, Chongqing University of Posts and Telecommunications (CQUPT), Chongqing, China, in 2014, and the PhD degree from the School of Computer Science and Technology, University of Science and Technology of China (USTC), Hefei, China, in 2019. His research focuses on robust machine learning theory and data mining methods for practical application scenarios, with emphasis on semi-supervised learning, sparse learning, representation learning, causal learning and inference, Bayesian optimization, multi-view fusion and learning, and unsupervised clustering.
 
-Dr. Jiang has actively published in prestigious conferences and journals in machine learning and data mining <a href="{{ site.author.googlescholar }}"><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&amp;url={{ gsBadgeUrl | url_encode }}&amp;labelColor=f6f6f6&amp;color=9cf&amp;style=flat&amp;label=citations&amp;cacheSeconds=300"></a>, including IEEE TPAMI, IEEE TIP, IEEE TNNLS, IEEE TFS, IEEE TKDE, IEEE TCYB, IEEE TII, IEEE TGRS, IEEE TETCI, ACM TKDD, ACM SIGKDD, ACM MM, AAAI, and IJCAI. He serves as an Editorial Board Member of Applied Soft Computing and Information Processing & Management, an Associate Editor of Neurocomputing, Pattern Recognition, and IEEE Signal Processing Letters, and a reviewer or program committee member for 30+ prestigious journals and conferences.
+Dr. Jiang has actively published in prestigious conferences and journals in machine learning and data mining <a href="{{ site.author.googlescholar }}"><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&amp;url={{ gsBadgeUrl | url_encode }}&amp;labelColor=f6f6f6&amp;color=9cf&amp;style=flat&amp;label=citations&amp;cacheSeconds=300"></a>, including IEEE TPAMI, IEEE TIP, IEEE TNNLS, IEEE TFS, IEEE TKDE, IEEE TCYB, IEEE TII, IEEE TGRS, IEEE TETCI, ACM TKDD, ACM SIGKDD, ACM MM, AAAI, and IJCAI. He serves as an Editorial Board Member of Information Processing & Management, an Associate Editor of IEEE Transactions on Image Processing, Applied Soft Computing, Neurocomputing, Pattern Recognition, and IEEE Signal Processing Letters, and a reviewer or program committee member for 30+ prestigious journals and conferences.
 
 <span class='anchor' id='recent-news'></span>
 # 🔥 Recent News
 
-- *Sep. 2026*: One paper, Resolution-Aware Structural Density Peak Clustering, has been accepted by NeurIPS 2026 <span class="news-tag news-tag--ccf">CCF-A</span>.
+#### Academic Services
+
+- *Oct. 2026*: Dr. Jiang has been appointed as an Associate Editor of IEEE Transactions on Image Processing (TIP).
+- *Oct. 2026*: Dr. Jiang has been appointed as an Associate Editor of Applied Soft Computing.
 - *Jul. 2026*: Dr. Jiang has been invited to serve as a Senior Program Committee (SPC) member for AAAI 2027.
+- *2026*: Dr. Jiang serves as an Associate Editor of Pattern Recognition and IEEE Signal Processing Letters.
+- *2026*: Dr. Jiang serves as an Editorial Board Member of Information Processing & Management.
+
+#### Research Highlights
+
+- *Dec. 2026*: Dr. Jiang's former master's student, [Chenglong Zhang](https://zhangchenglong-ai.github.io/), received the **Zhejiang Provincial Outstanding Master's Thesis Award (Academic Degree)**.
+- *Dec. 2026*: <button type="button" class="news-papers-toggle" aria-expanded="false" aria-controls="aaai-2027-papers">Four papers</button> have been accepted by AAAI 2027 <span class="news-tag news-tag--ccf">CCF-A</span>.
+  <ul id="aaai-2027-papers" class="news-paper-titles" hidden>
+    <li>Dynamic Balancing Multimodal Clustering for Unsupervised Semantic Discovery</li>
+    <li>Everything Comes with a Price: Cost-aware Active Learning with Partial Feedback</li>
+    <li>VL2M: Multi-view Multi-label Learning Driven by View-Label Correlations</li>
+    <li>Reliability-Guided Metric Adaptation for Multi-View Density Peak Clustering</li>
+  </ul>
+- *Sep. 2026*: One paper, Resolution-Aware Structural Density Peak Clustering, has been accepted by NeurIPS 2026 <span class="news-tag news-tag--ccf">CCF-A</span>.
 - *Jul. 2026*: One paper, Multi-view Feature Selection Method with Adaptive Projection Subspace Fusion, has been accepted by Pattern Recognition <span class="news-tag news-tag--sci">SCI Q1</span>.
 - *Jun. 2026*: One paper, Scalable Semi-supervised Learning with Discriminative Label Propagation and Correction, has been accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence <span class="news-tag news-tag--ccf">CCF-A</span> <span class="news-tag news-tag--sci">SCI Q1</span>.
-- *Jun. 2026*: One paper, Self-Enhanced Density Clustering for High Dimension and Low Sample Size Data, has been accepted by ACM SIGKDD 2026 <span class="news-tag news-tag--ccf">CCF-A</span>.
 
 <details class="news-more" markdown="1">
 <summary><span class="news-more__closed">More News</span><span class="news-more__open">Hide News</span></summary>
 
+- *Jun. 2026*: One paper, Self-Enhanced Density Clustering for High Dimension and Low Sample Size Data, has been accepted by ACM SIGKDD 2026 <span class="news-tag news-tag--ccf">CCF-A</span>.
 - *Jun. 2026*: One paper, Robust multi-view clustering via quadratic matrix factorization with manifold learning, has been accepted by IEEE Transactions on Image Processing <span class="news-tag news-tag--ccf">CCF-A</span> <span class="news-tag news-tag--sci">SCI Q1</span>.
 - *Jun. 2026*: One paper, Semi-Supervised Multi-Label Feature Selection with Consistent Sparse Graph Learning, has been accepted by Neural Networks <span class="news-tag news-tag--sci">SCI Q1</span>.
 - *Mar. 2026*: One paper, Multi-View Clustering with Granularity-Aware Pseudo Supervision, has been accepted by AAAI 2026 <span class="news-tag news-tag--ccf">CCF-A</span>.
 - *Jan. 2026*: One paper, M-STEP: Multi-Scale Temporal Information Enhancement and Propagation for Hierarchical Visual Transformer Tracking, has been accepted by IEEE Transactions on Multimedia <span class="news-tag news-tag--sci">SCI Q1</span>.
-- *2026*: Dr. Jiang serves as an Associate Editor of Pattern Recognition and IEEE Signal Processing Letters.
-- *2026*: Dr. Jiang serves as an Editorial Board Member of Information Processing & Management.
 - *Apr. 2025*: One paper, Collaborative Similarity Fusion and Consistency Recovery for Incomplete Multi-view Clustering, has been accepted by AAAI 2025 <span class="news-tag news-tag--ccf">CCF-A</span>.
 
 </details>
@@ -82,7 +97,8 @@ Dr. Jiang has actively published in prestigious conferences and journals in mach
 
 #### Editorship Services
 
-- Editorial Board Member, Applied Soft Computing (2024-present)
+- Associate Editor, IEEE Transactions on Image Processing (Oct. 2026-present)
+- Associate Editor, Applied Soft Computing (Oct. 2026-present); previously Editorial Board Member (2024-2026)
 - Associate Editor, Neurocomputing (2025-present)
 - Associate Editor, Pattern Recognition (2026-present)
 - Associate Editor, IEEE Signal Processing Letters (2026-present)
