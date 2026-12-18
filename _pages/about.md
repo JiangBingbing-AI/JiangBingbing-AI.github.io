@@ -34,7 +34,9 @@ Dr. Jiang has actively published in prestigious conferences and journals in mach
 
 #### Research Highlights
 
-- *Dec. 2026*: 🎉 Congratulations to [Chenglong Zhang](https://zhangchenglong-ai.github.io/), Dr. Jiang's master's student, on receiving the **Zhejiang Provincial Outstanding Master's Thesis Award (Academic Degree)**!
+{% comment %}Keep the thesis award first. Add new papers below it, newest first.{% endcomment %}
+- {:.news-pinned} <i class="far fa-bookmark" role="img" aria-label="Pinned" title="Pinned"></i> *Dec. 2026*: 🎉 Congratulations to [Chenglong Zhang](https://zhangchenglong-ai.github.io/), Dr. Jiang's master's student, on receiving the **Zhejiang Provincial Outstanding Master's Thesis Award (Academic Degree)**!
+- *Dec. 2026*: One paper, CORE: Coupled Representation and Cluster-Aware Topology for Scalable Multi-View Clustering, has been accepted by ICLR 2027 <span class="news-tag news-tag--ccf">CCF-A</span>.
 - *Dec. 2026*: <button type="button" class="news-papers-toggle" aria-expanded="false" aria-controls="aaai-2027-papers">Four papers</button> have been accepted by AAAI 2027 <span class="news-tag news-tag--ccf">CCF-A</span>.
   <ul id="aaai-2027-papers" class="news-paper-titles" hidden>
     <li>Dynamic Balancing Multimodal Clustering for Unsupervised Semantic Discovery</li>
@@ -44,11 +46,11 @@ Dr. Jiang has actively published in prestigious conferences and journals in mach
   </ul>
 - *Sep. 2026*: One paper, Resolution-Aware Structural Density Peak Clustering, has been accepted by NeurIPS 2026 <span class="news-tag news-tag--ccf">CCF-A</span>.
 - *Jul. 2026*: One paper, Multi-view Feature Selection Method with Adaptive Projection Subspace Fusion, has been accepted by Pattern Recognition <span class="news-tag news-tag--sci">SCI Q1</span>.
-- *Jun. 2026*: One paper, Scalable Semi-supervised Learning with Discriminative Label Propagation and Correction, has been accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence <span class="news-tag news-tag--ccf">CCF-A</span> <span class="news-tag news-tag--sci">SCI Q1</span>.
 
 <details class="news-more" markdown="1">
 <summary><span class="news-more__closed">More News</span><span class="news-more__open">Hide News</span></summary>
 
+- *Jun. 2026*: One paper, Scalable Semi-supervised Learning with Discriminative Label Propagation and Correction, has been accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence <span class="news-tag news-tag--ccf">CCF-A</span> <span class="news-tag news-tag--sci">SCI Q1</span>.
 - *Jun. 2026*: One paper, Self-Enhanced Density Clustering for High Dimension and Low Sample Size Data, has been accepted by ACM SIGKDD 2026 <span class="news-tag news-tag--ccf">CCF-A</span>.
 - *Jun. 2026*: One paper, Robust multi-view clustering via quadratic matrix factorization with manifold learning, has been accepted by IEEE Transactions on Image Processing <span class="news-tag news-tag--ccf">CCF-A</span> <span class="news-tag news-tag--sci">SCI Q1</span>.
 - *Jun. 2026*: One paper, Semi-Supervised Multi-Label Feature Selection with Consistent Sparse Graph Learning, has been accepted by Neural Networks <span class="news-tag news-tag--sci">SCI Q1</span>.
